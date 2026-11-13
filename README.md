@@ -1,21 +1,27 @@
-# Ortho Patients Web 0.4
+# Ortho Patients Web 0.5
 
-Release 15.10.2026. Agenda, pazienti e trattamenti nel browser.
+**Release 13/11/2026 — La tua ortodonzia, nel browser.**
 
-Questo repository contiene il sito statico pronto per GitHub Pages e il [pacchetto completo dei sorgenti](./Ortho-Patients-Web-0.4-sorgenti.zip), con istruzioni, test e workflow per ricompilare la versione web.
+Apri il sito: https://zerothehero76.github.io/ortho-patients-web/
 
-## Prova
+## Novità della 0.5
 
-Apri il sito pubblicato tramite GitHub Pages e scegli **Entra nella demo**: troverai tre pazienti fittizi, due studi e appuntamenti di oggi. Le modifiche della demo si azzerano uscendo o ricaricando.
+- Set previsti e set in corso per gli allineatori: iniziale, prima rifinitura, seconda rifinitura e successivi. Il set resta associato alla singola consegna e al suo calendario.
+- Materiale per il prossimo appuntamento nel Diario, con archi, allineatori e altri apparecchi a quantità.
+- Elenco da portare per studio/giornata, quantità aggregate e dettaglio dei pazienti; preparazione, consegna e ripristino.
+- Pinze, macchina fotografica, apribocca e altre attrezzature configurabili nelle Preferenze.
+- Sincronizzazione del prossimo appuntamento fra Diario, Trattamento e Agenda.
 
-**Apri archivio locale** crea o riapre invece un archivio indipendente in questo browser, protetto all’apertura da una password locale. I dati non sono sincronizzati tra dispositivi e non sono inviati a GitHub. Non sono inclusi dati dei pazienti della copia Mac.
+## Come provarla
 
-Schede e foto restano nel browser. Cancellare i dati del sito elimina l’archivio: conserva backup esterni con **Salva**. La password blocca l’interfaccia ma non cifra l’archivio locale; i backup possono essere cifrati. Per la prova con colleghi usa dati fittizi.
+Scegli **Entra nella demo** per usare tre pazienti fittizi. Cerca Bianchi per provare gli allineatori. La demo si azzera uscendo o ricaricando la pagina.
 
-## Pubblicazione
+**Apri archivio locale** crea o riapre un archivio indipendente nel browser. Schede e foto non vengono inviate a GitHub e non sono sincronizzate con altri dispositivi. L’aggiornamento mantiene lo spazio di salvataggio della 0.4. Esporta regolarmente un backup. La password blocca l’interfaccia locale ma non cifra l’archivio; i backup possono essere cifrati.
 
-GitHub Pages è configurabile dal ramo `main`, cartella `/ (root)`. I file del sito sono già compilati e `.nojekyll` ne consente la pubblicazione come sito statico.
+Il programma e la demo sono pubblici; non sono inclusi dati dei pazienti della copia Mac. Per la prova usare dati fittizi.
 
-## Verifiche
+## Sorgenti e pubblicazione
 
-Compilazione di produzione, test demo/agenda/backup cifrati e controlli nel browser su selezione paziente, studio automatico, motivo modificabile e download del backup. L’archivio IndexedDB ha superato la prova di scrittura/rilettura di 6 MB e l’ordine dei salvataggi. Resta da provare la versione su Safari e su un secondo computer.
+[Sorgenti completi 0.5](./Ortho-Patients-Web-0.5-sorgenti.zip), con istruzioni e test. I file nella cartella principale sono il sito già compilato; GitHub Pages pubblica dal ramo main, cartella root.
+
+Verificati compilazione, test su set e storico, calendari locali, materiali, preferenze e backup. Restano da provare Safari e il computer del collega.
